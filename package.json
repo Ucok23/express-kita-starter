@@ -1,0 +1,25 @@
+{
+  "name": "express-kita-starter",
+  "version": "1.0.0",
+  "description": "Express + TypeScript + @kitajs/html boilerplate",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Ucok Isa Lubis <ulubis98@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@kitajs/html": "^4.2.11",
+    "express": "^5.1.0"
+  }
+}
